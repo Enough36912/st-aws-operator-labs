@@ -11,9 +11,9 @@ The goal is not demos—it’s operator-grade workflows that actually hold up un
 - Documentation as a system, not an afterthought
 
 ## Labs (in progress)
-- EC2 deployment and troubleshooting (CLI)
-- Secure instance management using Systems Manager (no inbound SSH)
-- S3 static website hosting with IAM and access controls
+- [x] EC2 secure management using Systems Manager (no inbound SSH)
+- [x] S3 static website hosting with IAM access controls
+
 
 ## Runbook Philosophy
 Every lab produces:
